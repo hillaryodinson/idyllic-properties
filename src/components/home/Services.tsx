@@ -195,10 +195,9 @@ const Services = () => {
                 {/* Image */}
                 <div className={index % 2 === 1 ? "lg:col-start-1" : ""}>
                   <div className="relative aspect-[4/3] rounded-2xl overflow-hidden">
-                    <Image
+                    <img
                       src={service.image}
                       alt={service.title}
-                      fill
                       className="object-cover"
                     />
                     {/* Overlay */}

@@ -3,15 +3,13 @@
 import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import {
-  Search,
   Menu,
   X,
   Home,
   Building,
   Phone,
   User,
-  Heart,
-  Bell,
+  MessageCircle,
 } from "lucide-react";
 
 const Nav = () => {
@@ -31,11 +29,21 @@ const Nav = () => {
     setIsMenuOpen(!isMenuOpen);
   };
 
+  const openWhatsApp = () => {
+    // Nigerian WhatsApp number - replace with actual company number
+    const phoneNumber = "+2348166897526"; // Example: +234 901 234 5678
+    const message =
+      "Hello IDYLLIC, I'd like to get more information about your properties.";
+    const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
+      message
+    )}`;
+    window.open(url, "_blank");
+  };
+
   const navItems = [
-    { name: "Buy", href: "/buy", icon: Home },
-    { name: "Rent", href: "/rent", icon: Building },
+    { name: "About Us", href: "/about", icon: Home },
+    { name: "Properties", href: "/properties", icon: Building },
     { name: "Agents", href: "/agents", icon: User },
-    { name: "Contact", href: "/contact", icon: Phone },
   ];
 
   return (
@@ -66,7 +74,7 @@ const Nav = () => {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="flex items-center space-x-1 text-blue-700 hover:text-blue-900 font-medium transition-colors duration-200 group relative"
+                    className="flex items-center space-x-1 text-blue-700 hover:text-blue-900 font-medium transition-colors duration-200 group relative py-2"
                   >
                     <Icon className="w-4 h-4" />
                     <span>{item.name}</span>
@@ -76,37 +84,37 @@ const Nav = () => {
               })}
             </div>
 
-            {/* Desktop Search and Actions */}
+            {/* Desktop Actions */}
             <div className="hidden lg:flex items-center space-x-4">
-              {/* Search Bar */}
-              <div className="relative">
-                <input
-                  type="text"
-                  placeholder="Search properties..."
-                  className="pl-10 pr-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500 w-64 transition-all duration-200"
-                />
-                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
-              </div>
+              {/* WhatsApp Button */}
+              <button
+                onClick={openWhatsApp}
+                className="p-2 text-green-600 hover:text-green-700 hover:bg-green-50 rounded-lg transition-colors duration-200"
+                title="Chat with us on WhatsApp"
+              >
+                <MessageCircle className="w-5 h-5" />
+              </button>
 
-              {/* Action Buttons */}
-              <div className="flex items-center space-x-2">
-                <button className="p-2 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200">
-                  <Heart className="w-5 h-5" />
-                </button>
-                <button className="p-2 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200">
-                  <Bell className="w-5 h-5" />
-                </button>
-                <button className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium">
-                  Sign In
-                </button>
-              </div>
+              {/* Get in Touch Button */}
+              <button
+                onClick={openWhatsApp}
+                className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium"
+              >
+                Get in touch
+              </button>
             </div>
 
             {/* Mobile Menu Button */}
             <div className="flex lg:hidden items-center space-x-2">
-              <button className="p-2 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200">
-                <Search className="w-5 h-5" />
+              {/* Mobile WhatsApp Button */}
+              <button
+                onClick={openWhatsApp}
+                className="p-2 text-green-600 hover:text-green-700 hover:bg-green-50 rounded-lg transition-colors duration-200"
+                title="Chat with us on WhatsApp"
+              >
+                <MessageCircle className="w-5 h-5" />
               </button>
+
               <button
                 onClick={toggleMenu}
                 className="p-2 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200"
@@ -125,16 +133,6 @@ const Nav = () => {
         {isMenuOpen && (
           <div className="lg:hidden bg-white border-t border-gray-200 shadow-xl">
             <div className="px-4 pt-2 pb-6 space-y-4">
-              {/* Mobile Search */}
-              <div className="relative">
-                <input
-                  type="text"
-                  placeholder="Search properties..."
-                  className="w-full pl-10 pr-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-blue-500"
-                />
-                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 w-4 h-4 text-gray-400" />
-              </div>
-
               {/* Mobile Navigation Items */}
               <div className="space-y-2">
                 {navItems.map((item) => {
@@ -155,22 +153,33 @@ const Nav = () => {
 
               {/* Mobile Action Buttons */}
               <div className="pt-4 border-t border-gray-200 space-y-3">
-                <button className="flex items-center space-x-3 w-full p-3 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200">
-                  <Heart className="w-5 h-5" />
-                  <span>Favorites</span>
+                <button
+                  onClick={() => {
+                    openWhatsApp();
+                    setIsMenuOpen(false);
+                  }}
+                  className="flex items-center space-x-3 w-full p-3 text-green-600 hover:text-green-700 hover:bg-green-50 rounded-lg transition-colors duration-200"
+                >
+                  <MessageCircle className="w-5 h-5" />
+                  <span>Chat on WhatsApp</span>
                 </button>
-                <button className="flex items-center space-x-3 w-full p-3 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200">
-                  <Bell className="w-5 h-5" />
-                  <span>Notifications</span>
-                </button>
-                <button className="w-full bg-blue-900 text-white py-3 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium">
-                  Sign In
+                <button
+                  onClick={() => {
+                    openWhatsApp();
+                    setIsMenuOpen(false);
+                  }}
+                  className="w-full bg-blue-900 text-white py-3 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium"
+                >
+                  Get in touch
                 </button>
               </div>
             </div>
           </div>
         )}
       </nav>
+
+      {/* Add padding to prevent content from being hidden behind fixed nav */}
+      <div className="h-16 lg:h-20"></div>
     </>
   );
 };

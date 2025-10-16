@@ -76,8 +76,8 @@ const About = () => {
               </p>
               <p className="text-lg text-gray-600 leading-relaxed">
                 We believe that finding a home is more than just a
-                transaction—it's about discovering a space where memories are
-                made, families grow, and dreams come true. This philosophy
+                transaction—it&apos;s about discovering a space where memories
+                are made, families grow, and dreams come true. This philosophy
                 drives our commitment to exceptional service and attention to
                 detail.
               </p>

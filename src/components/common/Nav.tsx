@@ -60,9 +60,6 @@ const Nav = () => {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link href="/" className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-blue-900 rounded-lg flex items-center justify-center">
-                <Home className="w-6 h-6 text-white" />
-              </div>
               <span className="text-2xl font-bold text-blue-900">IDYLLIC</span>
             </Link>
 
@@ -76,7 +73,6 @@ const Nav = () => {
                     href={item.href}
                     className="flex items-center space-x-1 text-blue-700 hover:text-blue-900 font-medium transition-colors duration-200 group relative py-2"
                   >
-                    <Icon className="w-4 h-4" />
                     <span>{item.name}</span>
                     <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 group-hover:w-full transition-all duration-300" />
                   </Link>

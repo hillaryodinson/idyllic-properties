@@ -66,9 +66,6 @@ const Footer = () => {
           {/* Brand Column */}
           <div className="lg:col-span-2">
             <Link href="/" className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center">
-                <Home className="w-6 h-6 text-white" />
-              </div>
               <span className="text-2xl font-bold text-white">IDYLLIC</span>
             </Link>
             <p className="text-gray-300 mb-6 leading-relaxed max-w-md">

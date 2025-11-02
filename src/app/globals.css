@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Brand Colors from your palette */
+  --bete29: #beb129; /* GOLD */
+  --ededed: #ededed; /* GRAY-WHITE */
+  --charcoal-black: #161616; /* CHARCOAL BLACK */
+
+  /* Semantic color variables */
+  --background: var(--ededed);
+  --foreground: var(--charcoal-black);
+  --accent: var(--bete29);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-satoshi), Arial, sans-serif;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: var(--charcoal-black);
+    --foreground: var(--ededed);
   }
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+}
+
+/* Custom utility classes for brand colors */
+.bg-gold {
+  background-color: var(--bete29);
+}
+
+.bg-gray-white {
+  background-color: var(--ededed);
+}
+
+.bg-charcoal-black {
+  background-color: var(--charcoal-black);
+}
+
+.text-gold {
+  color: var(--bete29);
+}
+
+.text-gray-white {
+  color: var(--ededed);
+}
+
+.text-charcoal-black {
+  color: var(--charcoal-black);
+}
+
+.border-gold {
+  border-color: var(--bete29);
+}
+
+/* Force nav to always use brand colors regardless of dark mode */
+.nav-brand-colors {
+  background-color: var(--ededed) !important;
+  color: var(--charcoal-black) !important;
+}
+
+.nav-brand-colors .text-brand-foreground {
+  color: var(--charcoal-black) !important;
+}
+
+.nav-brand-colors .hover-brand-gold:hover {
+  color: var(--bete29) !important;
 }

@@ -45,14 +45,14 @@ const About = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-12 md:mb-16">
-          <div className="inline-block bg-blue-100 px-3 md:px-4 py-1 md:py-2 rounded-full mb-3 md:mb-4">
-            <span className="text-blue-800 text-xs md:text-sm font-semibold uppercase tracking-wider">
+          <div className="inline-block bg-[#BE7E29]/10 px-3 md:px-4 py-1 md:py-2 rounded-full mb-3 md:mb-4">
+            <span className="text-[#BE7E29] text-xs md:text-sm font-semibold uppercase tracking-wider">
               About IDYLLIC
             </span>
           </div>
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-light text-gray-900 mb-4 md:mb-6">
             Building Dreams,{" "}
-            <span className="text-blue-800">Creating Legacies</span>
+            <span className="text-[#BE7E29]">Creating Legacies</span>
           </h2>
           <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed px-4">
             For over 25 years, IDYLLIC has been the trusted partner for families
@@ -88,32 +88,32 @@ const About = () => {
 
             {/* Stats */}
             <div className="grid grid-cols-2 gap-3 md:gap-6">
-              <div className="text-center p-4 md:p-6 bg-blue-50 rounded-xl md:rounded-2xl">
-                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-blue-800 mb-1 md:mb-2">
+              <div className="text-center p-4 md:p-6 bg-[#BE7E29]/10 rounded-xl md:rounded-2xl">
+                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-[#BE7E29] mb-1 md:mb-2">
                   25+
                 </div>
                 <div className="text-xs md:text-sm text-gray-600 font-medium">
                   Years Experience
                 </div>
               </div>
-              <div className="text-center p-4 md:p-6 bg-blue-50 rounded-xl md:rounded-2xl">
-                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-blue-800 mb-1 md:mb-2">
+              <div className="text-center p-4 md:p-6 bg-[#BE7E29]/10 rounded-xl md:rounded-2xl">
+                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-[#BE7E29] mb-1 md:mb-2">
                   10K+
                 </div>
                 <div className="text-xs md:text-sm text-gray-600 font-medium">
                   Properties Sold
                 </div>
               </div>
-              <div className="text-center p-4 md:p-6 bg-blue-50 rounded-xl md:rounded-2xl">
-                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-blue-800 mb-1 md:mb-2">
+              <div className="text-center p-4 md:p-6 bg-[#BE7E29]/10 rounded-xl md:rounded-2xl">
+                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-[#BE7E29] mb-1 md:mb-2">
                   98%
                 </div>
                 <div className="text-xs md:text-sm text-gray-600 font-medium">
                   Client Satisfaction
                 </div>
               </div>
-              <div className="text-center p-4 md:p-6 bg-blue-50 rounded-xl md:rounded-2xl">
-                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-blue-800 mb-1 md:mb-2">
+              <div className="text-center p-4 md:p-6 bg-[#BE7E29]/10 rounded-xl md:rounded-2xl">
+                <div className="text-xl md:text-2xl lg:text-3xl font-bold text-[#BE7E29] mb-1 md:mb-2">
                   $2B+
                 </div>
                 <div className="text-xs md:text-sm text-gray-600 font-medium">
@@ -135,7 +135,7 @@ const About = () => {
               />
             </div>
             {/* Experience Badge */}
-            <div className="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-6 bg-blue-800 text-white p-4 md:p-6 rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl">
+            <div className="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-6 bg-[#BE7E29] text-white p-4 md:p-6 rounded-xl md:rounded-2xl shadow-xl md:shadow-2xl">
               <div className="text-center">
                 <div className="text-lg md:text-2xl font-bold">25+</div>
                 <div className="text-xs md:text-sm font-medium">
@@ -165,8 +165,8 @@ const About = () => {
                   key={index}
                   className="text-center p-6 md:p-8 bg-white rounded-xl md:rounded-2xl border border-gray-100 hover:shadow-lg md:hover:shadow-xl transition-all duration-300 hover:border-blue-200"
                 >
-                  <div className="bg-blue-100 w-12 h-12 md:w-16 md:h-16 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
-                    <Icon className="w-6 h-6 md:w-8 md:h-8 text-blue-800" />
+                  <div className="bg-[#BE7E29]/10 w-12 h-12 md:w-16 md:h-16 rounded-xl md:rounded-2xl flex items-center justify-center mx-auto mb-4 md:mb-6">
+                    <Icon className="w-6 h-6 md:w-8 md:h-8 text-[#BE7E29]" />
                   </div>
                   <h4 className="text-lg md:text-xl font-semibold text-gray-900 mb-3 md:mb-4">
                     {value.title}
@@ -192,7 +192,7 @@ const About = () => {
           </div>
           <div className="relative">
             {/* Timeline line - Hidden on mobile, visible on md and up */}
-            <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-blue-200"></div>
+            <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-[#BE7E29]/10"></div>
 
             <div className="space-y-8 md:space-y-12">
               {milestones.map((milestone, index) => (
@@ -211,7 +211,7 @@ const About = () => {
                     } mb-4 md:mb-0`}
                   >
                     <div className="bg-white p-4 md:p-6 rounded-xl md:rounded-2xl shadow-lg border border-gray-100">
-                      <div className="text-xl md:text-2xl font-bold text-blue-800 mb-1 md:mb-2">
+                      <div className="text-xl md:text-2xl font-bold text-[#BE7E29] mb-1 md:mb-2">
                         {milestone.year}
                       </div>
                       <div className="text-base md:text-lg text-gray-700 font-medium">
@@ -221,7 +221,7 @@ const About = () => {
                   </div>
 
                   {/* Timeline dot - Hidden on mobile, visible on md and up */}
-                  <div className="hidden md:flex w-6 h-6 md:w-8 md:h-8 bg-blue-800 rounded-full border-4 border-white z-10 flex-shrink-0"></div>
+                  <div className="hidden md:flex w-6 h-6 md:w-8 md:h-8 bg-[#BE7E29] rounded-full border-4 border-white z-10 flex-shrink-0"></div>
 
                   {/* Spacer for desktop */}
                   <div className="hidden md:block w-1/2"></div>
@@ -232,7 +232,7 @@ const About = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="text-center bg-blue-800 rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-12 text-white">
+        <div className="text-center bg-[#BE7E29] rounded-2xl md:rounded-3xl p-6 md:p-8 lg:p-12 text-white">
           <h3 className="text-2xl md:text-3xl lg:text-4xl font-light mb-4 md:mb-6">
             Ready to Find Your Dream Home?
           </h3>
@@ -241,10 +241,10 @@ const About = () => {
             their real estate journey.
           </p>
           <div className="flex flex-col sm:flex-row gap-3 md:gap-4 justify-center">
-            <button className="bg-white text-blue-800 px-6 md:px-8 py-3 md:py-4 rounded-lg md:rounded-xl hover:bg-gray-100 transition-colors duration-200 font-semibold text-sm md:text-base">
+            <button className="bg-white text-[#BE7E29] px-6 md:px-8 py-3 md:py-4 rounded-lg md:rounded-xl hover:bg-gray-100 transition-colors duration-200 font-semibold text-sm md:text-base">
               Contact Our Team
             </button>
-            <button className="border-2 border-white text-white px-6 md:px-8 py-3 md:py-4 rounded-lg md:rounded-xl hover:bg-white hover:text-blue-800 transition-colors duration-200 font-semibold text-sm md:text-base">
+            <button className="border-2 border-white text-white px-6 md:px-8 py-3 md:py-4 rounded-lg md:rounded-xl hover:bg-white hover:text-[#BE7E29] transition-colors duration-200 font-semibold text-sm md:text-base">
               View Properties
             </button>
           </div>

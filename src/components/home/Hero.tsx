@@ -121,7 +121,7 @@ const Hero = () => {
             <img
               src={slide.image}
               alt={slide.title}
-              style={{ objectFit: "cover", width: "100%", height: "100%" }}
+              // style={{ objectFit: "cover", width: "100%", height: "100%" }}
               className="object-cover"
               loading="lazy"
             />
@@ -132,7 +132,7 @@ const Hero = () => {
                 {/* Text Content */}
                 <div className="text-white space-y-6">
                   <div className="space-y-4">
-                    <div className="inline-block bg-blue-800/90 backdrop-blur-sm px-4 py-2 rounded-full">
+                    <div className="inline-block bg-[#BE7E29]/90 backdrop-blur-sm px-4 py-2 rounded-full">
                       <p className="text-blue-100 text-sm font-medium">
                         {slide.stats}
                       </p>
@@ -159,7 +159,7 @@ const Hero = () => {
                             className="w-full px-4 md:px-6 py-3 md:py-4 text-gray-800 rounded-xl border-none focus:ring-2 focus:ring-blue-600 outline-none text-base md:text-lg"
                           />
                         </div>
-                        <button className="bg-blue-800 text-white px-6 md:px-8 py-3 md:py-4 rounded-xl hover:bg-blue-900 transition-all duration-300 font-semibold flex items-center justify-center gap-2 md:gap-3 min-w-[140px] md:min-w-[160px]">
+                        <button className="bg-[#BE7E29] text-white px-6 md:px-8 py-3 md:py-4 rounded-xl hover:bg-blue-900 transition-all duration-300 font-semibold flex items-center justify-center gap-2 md:gap-3 min-w-[140px] md:min-w-[160px]">
                           <Search className="w-4 h-4 md:w-5 md:h-5" />
                           Search
                         </button>
@@ -196,7 +196,7 @@ const Hero = () => {
                             key={index}
                             className="flex items-start gap-3 md:gap-4 p-2 md:p-3 rounded-xl hover:bg-white/5 transition-all duration-300"
                           >
-                            <div className="bg-blue-800/80 p-2 md:p-3 rounded-lg flex-shrink-0">
+                            <div className="bg-[#BE7E29]/80 p-2 md:p-3 rounded-lg flex-shrink-0">
                               <Icon className="w-5 h-5 md:w-6 md:h-6 text-white" />
                             </div>
                             <div>
@@ -221,6 +221,7 @@ const Hero = () => {
 
       {/* Carousel Controls */}
       <button
+        title="button"
         onClick={prevSlide}
         className="absolute left-4 md:left-6 top-1/2 transform -translate-y-1/2 z-30 bg-white/10 hover:bg-white/20 text-white p-3 md:p-4 rounded-full backdrop-blur-sm transition-all duration-300 border border-white/20 hover:scale-110"
         disabled={isTransitioning}
@@ -228,6 +229,7 @@ const Hero = () => {
         <ChevronLeft className="w-5 h-5 md:w-6 md:h-6" />
       </button>
       <button
+        title="button"
         onClick={nextSlide}
         className="absolute right-4 md:right-6 top-1/2 transform -translate-y-1/2 z-30 bg-white/10 hover:bg-white/20 text-white p-3 md:p-4 rounded-full backdrop-blur-sm transition-all duration-300 border border-white/20 hover:scale-110"
         disabled={isTransitioning}
@@ -261,11 +263,11 @@ const Hero = () => {
               const Icon = stat.icon;
               return (
                 <div key={index} className="flex items-center gap-2 md:gap-4">
-                  <div className="bg-blue-800 p-2 md:p-3 rounded-lg flex-shrink-0">
+                  <div className="bg-[#BE7E29] p-2 md:p-3 rounded-lg flex-shrink-0">
                     <Icon className="w-4 h-4 md:w-6 md:h-6 text-white" />
                   </div>
                   <div>
-                    <div className="text-lg md:text-2xl font-bold text-blue-800">
+                    <div className="text-lg md:text-2xl font-bold text-gold">
                       {stat.number}
                     </div>
                     <div className="text-gray-600 font-medium text-xs md:text-sm">

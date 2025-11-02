@@ -134,14 +134,14 @@ const Services = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="text-center mb-16">
-          <div className="inline-block bg-blue-100 px-4 py-2 rounded-full mb-4">
-            <span className="text-blue-800 text-sm font-semibold uppercase tracking-wider">
+          <div className="inline-block bg-[#BE7E29]/10 px-4 py-2 rounded-full mb-4">
+            <span className="text-[#BE7E29] text-sm font-semibold uppercase tracking-wider">
               Our Services
             </span>
           </div>
           <h2 className="text-4xl md:text-5xl font-light text-gray-900 mb-6">
             Comprehensive Real Estate{" "}
-            <span className="text-blue-800">Solutions</span>
+            <span className="text-[#BE7E29]">Solutions</span>
           </h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
             From finding your dream home to maximizing your investment returns,
@@ -164,8 +164,8 @@ const Services = () => {
                 {/* Content */}
                 <div className={index % 2 === 1 ? "lg:col-start-2" : ""}>
                   <div className="flex items-center gap-4 mb-6">
-                    <div className="bg-blue-100 p-3 rounded-2xl">
-                      <Icon className="w-8 h-8 text-blue-800" />
+                    <div className="bg-[#BE7E29]/10 p-3 rounded-2xl">
+                      <Icon className="w-8 h-8 text-[#BE7E29]" />
                     </div>
                     <h3 className="text-3xl font-light text-gray-900">
                       {service.title}
@@ -180,14 +180,14 @@ const Services = () => {
                         key={featureIndex}
                         className="flex items-center gap-3"
                       >
-                        <div className="w-2 h-2 bg-blue-800 rounded-full"></div>
+                        <div className="w-2 h-2 bg-[#BE7E29] rounded-full"></div>
                         <span className="text-gray-700 font-medium">
                           {feature}
                         </span>
                       </div>
                     ))}
                   </div>
-                  <button className="mt-8 bg-blue-800 text-white px-8 py-4 rounded-xl hover:bg-blue-900 transition-colors duration-200 font-semibold">
+                  <button className="mt-8 bg-[#BE7E29] text-white px-8 py-4 rounded-xl hover:bg-blue-900 transition-colors duration-200 font-semibold">
                     Learn More
                   </button>
                 </div>
@@ -227,8 +227,8 @@ const Services = () => {
                   key={index}
                   className="bg-gray-50 rounded-2xl p-8 text-center hover:shadow-xl transition-all duration-300 hover:border-blue-200 border border-transparent"
                 >
-                  <div className="bg-blue-100 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                    <Icon className="w-8 h-8 text-blue-800" />
+                  <div className="bg-[#BE7E29]/10 w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6">
+                    <Icon className="w-8 h-8 text-[#BE7E29]" />
                   </div>
                   <h4 className="text-xl font-semibold text-gray-900 mb-4">
                     {service.title}
@@ -259,7 +259,7 @@ const Services = () => {
               return (
                 <div key={index} className="text-center">
                   <div className="relative mb-6">
-                    <div className="w-20 h-20 bg-blue-800 rounded-2xl flex items-center justify-center mx-auto mb-4">
+                    <div className="w-20 h-20 bg-[#BE7E29] rounded-2xl flex items-center justify-center mx-auto mb-4">
                       <Icon className="w-8 h-8 text-white" />
                     </div>
                     <div className="absolute -top-2 -right-2 bg-blue-600 text-white w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold">
@@ -279,7 +279,7 @@ const Services = () => {
         </div>
 
         {/* CTA Section */}
-        <div className="text-center bg-blue-800 rounded-3xl p-12 text-white">
+        <div className="text-center bg-[#BE7E29] rounded-3xl p-12 text-white">
           <h3 className="text-3xl md:text-4xl font-light mb-6">
             Ready to Start Your Journey?
           </h3>
@@ -288,10 +288,10 @@ const Services = () => {
             estate transaction.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <button className="bg-white text-blue-800 px-8 py-4 rounded-xl hover:bg-gray-100 transition-colors duration-200 font-semibold">
+            <button className="bg-white text-[#BE7E29] px-8 py-4 rounded-xl hover:bg-gray-100 transition-colors duration-200 font-semibold">
               Book Consultation
             </button>
-            <button className="border-2 border-white text-white px-8 py-4 rounded-xl hover:bg-white hover:text-blue-800 transition-colors duration-200 font-semibold">
+            <button className="border-2 border-white text-white px-8 py-4 rounded-xl hover:bg-white hover:text-[#BE7E29] transition-colors duration-200 font-semibold">
               View All Services
             </button>
           </div>

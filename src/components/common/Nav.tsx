@@ -31,7 +31,7 @@ const Nav = () => {
 
   const openWhatsApp = () => {
     // Nigerian WhatsApp number - replace with actual company number
-    const phoneNumber = "+2348166897526"; // Example: +234 901 234 5678
+    const phoneNumber = "+2348166897526";
     const message =
       "Hello IDYLLIC, I'd like to get more information about your properties.";
     const url = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(
@@ -52,15 +52,19 @@ const Nav = () => {
       <nav
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-white shadow-lg py-2"
-            : "bg-white/95 backdrop-blur-sm py-4"
+            ? "bg-gray-white shadow-lg py-2" // Using GRAY-WHITE (#EDEDED)
+            : "bg-gray-white backdrop-blur-sm py-4" // Using GRAY-WHITE with opacity
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link href="/" className="flex items-center space-x-2">
-              <span className="text-2xl font-bold text-blue-900">IDYLLIC</span>
+              <img
+                src="/company_logo.png"
+                alt="company_logo"
+                className="h-[3rem] w-[3rem]"
+              />
             </Link>
 
             {/* Desktop Navigation */}
@@ -71,10 +75,11 @@ const Nav = () => {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="flex items-center space-x-1 text-blue-700 hover:text-blue-900 font-medium transition-colors duration-200 group relative py-2"
+                    className="flex items-center space-x-1 text-charcoal-black hover:text-gold font-medium transition-colors duration-200 group relative py-2" // CHARCOAL BLACK to GOLD on hover
                   >
                     <span>{item.name}</span>
-                    <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-blue-900 group-hover:w-full transition-all duration-300" />
+                    <div className="absolute bottom-0 left-0 w-0 h-0.5 bg-gold group-hover:w-full transition-all duration-300" />{" "}
+                    {/* GOLD underline */}
                   </Link>
                 );
               })}
@@ -94,7 +99,7 @@ const Nav = () => {
               {/* Get in Touch Button */}
               <button
                 onClick={openWhatsApp}
-                className="bg-blue-900 text-white px-6 py-2 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium"
+                className="bg-gold text-charcoal-black px-6 py-2 rounded-lg hover:bg-gold/90 transition-colors duration-200 font-medium" // GOLD background, CHARCOAL BLACK text
               >
                 Get in touch
               </button>
@@ -113,7 +118,7 @@ const Nav = () => {
 
               <button
                 onClick={toggleMenu}
-                className="p-2 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200"
+                className="p-2 text-charcoal-black hover:text-gold hover:bg-gold/10 rounded-lg transition-colors duration-200" // CHARCOAL BLACK to GOLD on hover
               >
                 {isMenuOpen ? (
                   <X className="w-6 h-6" />
@@ -127,7 +132,9 @@ const Nav = () => {
 
         {/* Mobile Menu */}
         {isMenuOpen && (
-          <div className="lg:hidden bg-white border-t border-gray-200 shadow-xl">
+          <div className="lg:hidden bg-gray-white border-t border-gold/20 shadow-xl">
+            {" "}
+            {/* GRAY-WHITE background with GOLD border */}
             <div className="px-4 pt-2 pb-6 space-y-4">
               {/* Mobile Navigation Items */}
               <div className="space-y-2">
@@ -137,7 +144,7 @@ const Nav = () => {
                     <Link
                       key={item.name}
                       href={item.href}
-                      className="flex items-center space-x-3 p-3 text-blue-700 hover:text-blue-900 hover:bg-blue-50 rounded-lg transition-colors duration-200 font-medium"
+                      className="flex items-center space-x-3 p-3 text-charcoal-black hover:text-gold hover:bg-gold/10 rounded-lg transition-colors duration-200 font-medium" // CHARCOAL BLACK to GOLD on hover
                       onClick={() => setIsMenuOpen(false)}
                     >
                       <Icon className="w-5 h-5" />
@@ -148,7 +155,9 @@ const Nav = () => {
               </div>
 
               {/* Mobile Action Buttons */}
-              <div className="pt-4 border-t border-gray-200 space-y-3">
+              <div className="pt-4 border-t border-gold/20 space-y-3">
+                {" "}
+                {/* GOLD border */}
                 <button
                   onClick={() => {
                     openWhatsApp();
@@ -164,7 +173,7 @@ const Nav = () => {
                     openWhatsApp();
                     setIsMenuOpen(false);
                   }}
-                  className="w-full bg-blue-900 text-white py-3 rounded-lg hover:bg-blue-800 transition-colors duration-200 font-medium"
+                  className="w-full bg-gold text-charcoal-black py-3 rounded-lg hover:bg-gold/90 transition-colors duration-200 font-medium" // GOLD background, CHARCOAL BLACK text
                 >
                   Get in touch
                 </button>
